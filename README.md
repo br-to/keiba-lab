@@ -2,6 +2,7 @@
 
 競馬予想を発走前に固定し、買い方を検証するための小さなリポジトリ。的中を保証するものではなく、自動購入やオッズ取得はしません。
 
+- [2026年の過去ログ（7レース）](docs/archive-2026.md)
 - [戦略 v0.1](docs/strategy.md)
 - [発走前ログ](docs/pre-race-template.md) / [結果と振り返り](docs/review-template.md)
 
