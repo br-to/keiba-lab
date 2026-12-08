@@ -1,0 +1,8 @@
+{
+  "race_id": "fictional-do-not-score",
+  "odds_timestamp_jst": null,
+  "win_odds": {"1": 2.2, "2": 4.5, "3": 6, "4": 8, "5": 12, "6": 20, "7": 30, "8": 40},
+  "excluded": ["1"],
+  "q": 0.30,
+  "reason": "架空例。1番が3着外になる確率を30%と仮定した感度チェック"
+}
