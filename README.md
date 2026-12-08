@@ -4,6 +4,7 @@
 
 - [2026年の過去ログ（7レース）](docs/archive-2026.md)
 - [戦略 v0.2](docs/strategy.md)
+- [除外候補で確率を補正する紙上実験](docs/screening-experiment.md)
 - [発走前ログ](docs/pre-race-template.md) / [結果と振り返り](docs/review-template.md)
 
 ## 使い方
